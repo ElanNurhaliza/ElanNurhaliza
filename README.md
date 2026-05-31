@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Elan Nurhaliza 👋
 
-<!--
-**ElanNurhaliza/ElanNurhaliza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## **🚀 About Me**
 
-Here are some ideas to get you started:
+I'm an AI and Machine Learning enthusiast with experience in building, training, and evaluating predictive models. I enjoy transforming data into actionable insights through machine learning, data analysis, and intelligent systems development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## **🧠 Expertise**
+
+- 🤖 Machine Learning Model Training
+- 📊 Data Analysis & Visualization
+- 🎯 Model Evaluation & Optimization
+- 🔍 Feature Engineering
+- 📈 Predictive Analytics
+- 🧠 Deep Learning
+- 📋 Data Preprocessing
+
+---
+
+## **🛠️ Tech Stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+---
+
+## **📊 Core Skills**
+
+- Model Training & Validation
+- Accuracy, Precision, Recall, F1-Score
+- Classification & Regression
+- Clustering Analysis
+- Time Series Forecasting
+- Data Cleaning & Feature Engineering
+
+---
+
+## **✨ Current Focus**
+
+Building AI-powered solutions using Machine Learning and Deep Learning to solve real-world problems.
