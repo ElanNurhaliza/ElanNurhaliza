@@ -6,6 +6,14 @@ I'm an AI and Machine Learning enthusiast with experience in building, training,
 
 ---
 
+## **🌐 Portfolio Website**
+
+Explore my portfolio website to learn more about my projects, skills, and professional journey:
+
+🔗 **Portfolio:** https://elannurhaliza.github.io/
+
+---
+
 ## **🧠 Expertise**
 
 - 🤖 Machine Learning Model Training
